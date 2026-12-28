@@ -310,3 +310,6 @@ export class BugBoard {
 }
 
 export const appBuild = APP_BUILD;
+
+// Shared page object used by the visitor UI and the runtime's site actions.
+export const App = { page: null };
