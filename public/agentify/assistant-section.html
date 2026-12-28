@@ -1,0 +1,18 @@
+<!--
+  Assistant mount for BugBoard. Keep the ids: site.js uses #assistant-status and
+  #agent-app, and the runtime fills the data-ns-slot elements.
+-->
+<section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+  <h2 id="assistant-heading">Ask BugBoard</h2>
+  <p>The report assistant summarizes your capture, asks up to three questions about what the evidence cannot establish, and drafts a report you review below.</p>
+  <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+  <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+  <div id="agent-app">
+    <div data-ns-slot="header"></div>
+    <div class="assistant-panels">
+      <div data-ns-slot="chat"></div>
+      <div data-ns-slot="agents"></div>
+    </div>
+    <div data-ns-slot="settings"></div>
+  </div>
+</section>

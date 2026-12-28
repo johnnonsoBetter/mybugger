@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "bug_triage"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

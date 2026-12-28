@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "bug_triage",
+      "front_man": "report_assistant",
+      "aliases": [
+        "bug_triage",
+        "report_assistant"
+      ],
+      "url": "bug_triage"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
