@@ -238,6 +238,7 @@ export class BugBoard {
       };
     }
     this.report.draft = { ...this.report.draft, ...clean };
+    this.report.reviewed = false;
     this.emit();
     return { ok: true, report: JSON.parse(JSON.stringify(this.report)) };
   }
